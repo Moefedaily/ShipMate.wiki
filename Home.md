@@ -1,4 +1,4 @@
-# ShipMate – Home
+# ShipMate
 
 Helllloos sur la **documentation officielle du projet ShipMate**.
 
