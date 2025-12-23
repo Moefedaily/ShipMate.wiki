@@ -1,6 +1,6 @@
 # ShipMate
 
-Helllloos sur la **documentation officielle du projet ShipMate**.
+Helllloos sur la **documentation du projet ShipMate**.
 
 ShipMate est une plateforme de **crowd-shipping** permettant de mettre en relation des expéditeurs souhaitant envoyer des colis avec des conducteurs effectuant déjà des trajets compatibles.
 Le projet vise à exploiter des déplacements existants afin de proposer une solution de livraison flexible, efficace et structurée.
