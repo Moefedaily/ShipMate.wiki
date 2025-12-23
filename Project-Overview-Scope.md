@@ -45,7 +45,7 @@ Le périmètre fonctionnel du projet couvre les scénarios principaux suivants :
 * Validation de la livraison
 * Supervision administrative
 
-Ces scénarios constituent la base des parcours utilisateurs décrits dans les sections fonctionnelles.
+###### Ces scénarios constituent la base des parcours utilisateurs décrits dans les sections fonctionnelles.
 
 ---
 
@@ -75,7 +75,7 @@ Les éléments suivants ne sont pas inclus dans le périmètre fonctionnel actue
 * Intégration avec des transporteurs tiers
 * Applications mobiles natives
 
-Ces fonctionnalités pourront faire l’objet d’évolutions ultérieures.
+###### Ces fonctionnalités pourront faire l’objet d’évolutions ultérieures.
 
 ---
 
@@ -87,7 +87,7 @@ L’application repose sur trois rôles distincts :
 * **Conducteur** : consulte, accepte et réalise les livraisons
 * **Administrateur** : supervise les utilisateurs, les expéditions et l’activité globale
 
-Chaque rôle dispose de permissions spécifiques afin de garantir la cohérence et la sécurité des opérations.
+###### Chaque rôle dispose de permissions spécifiques afin de garantir la cohérence et la sécurité des opérations.
 
 ---
 
@@ -101,7 +101,7 @@ Le projet est soumis aux contraintes suivantes :
 * Dépendance à des services externes (paiement, géolocalisation)
 * Interactions asynchrones entre utilisateurs
 
-Ces contraintes influencent directement les choix techniques et architecturaux.
+###### Ces contraintes influencent directement les choix techniques et architecturaux.
 
 ---
 
@@ -128,8 +128,10 @@ Ce diagramme illustre le cycle de vie complet d’une expédition au sein de la 
 * Livraison
 * Validation finale
 
-<img width="593" height="379" alt="Diagramme de flux" src="https://github.com/user-attachments/assets/7c862d18-797f-4124-87dd-eb5bce5e0736" />
+<img width="593" height="395" alt="Diagramme de flux" src="https://github.com/user-attachments/assets/b6bbd62b-fa23-4bd5-9a4b-8fcdd377b5eb" />
 
+
+###### Ce flux fonctionnel décrit le cycle nominal d’une expédition et ne représente pas les cas d’annulation volontaire avant acceptation par un conducteur
 
 ---
 
@@ -155,24 +157,20 @@ Les captures d’écran suivantes illustrent les principaux parcours fonctionnel
 
  **Parcours Expéditeur**
 
-* Création d’une expédition
-  *(Capture d’écran à insérer)*
-* Suivi du statut de livraison
-  *(Capture d’écran à insérer)*
+- Figure 1 – Création d’une expédition (capture d’écran à insérer)
+- Figure 2 – Suivi du statut de livraison (capture d’écran à insérer)
+
 
  **Parcours Conducteur**
 
-* Consultation des expéditions disponibles
-  *(Capture d’écran à insérer)*
-* Acceptation d’une expédition
-  *(Capture d’écran à insérer)*
-* Mise à jour du statut de livraison
-  *(Capture d’écran à insérer)*
+- Figure 3 – Consultation des expéditions disponibles (capture d’écran à insérer)
+- Figure 4 – Acceptation d’une expédition (capture d’écran à insérer)
+- Figure 5 – Mise à jour du statut de livraison (capture d’écran à insérer)
+
 
  **Parcours Administrateur**
 
-* Tableau de bord de supervision
-  *(Capture d’écran à insérer)*
+- Figure 6 – Tableau de bord de supervision (capture d’écran à insérer)
 
 ---
 
