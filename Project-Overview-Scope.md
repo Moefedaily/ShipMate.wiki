@@ -1,5 +1,3 @@
-# Project Overview & Scope
-
 Cette section présente le contexte global du projet ShipMate, ses objectifs, son périmètre fonctionnel ainsi que les contraintes et hypothèses associées.
 Elle définit le cadre dans lequel l’application opère et sert de base aux spécifications fonctionnelles et techniques détaillées dans les sections suivantes.
 
