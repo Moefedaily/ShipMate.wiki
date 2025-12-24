@@ -24,6 +24,7 @@ Le système met en œuvre un principe de **rotation des refresh tokens** afin de
 
 Cette stratégie permet de réduire significativement les risques liés aux attaques par rejeu (replay attacks) ou à l’utilisation frauduleuse d’un refresh token compromis. Ainsi, même si un refresh token venait à être intercepté, son exploitation serait limitée dans le temps et rapidement rendue impossible dès qu’un nouveau cycle de rafraîchissement est déclenché.
 
+> *Cette partie pourra être complétée ultérieurement par un schéma synthétique illustrant le cycle de vie des access tokens et des refresh tokens.*
 ---
 
 ## Protection des identifiants et des données sensibles
@@ -42,6 +43,8 @@ L’accès aux fonctionnalités de l’application est strictement contrôlé en
 
 Cette séparation claire des droits permet de limiter les abus, d’éviter les escalades de privilèges et de renforcer la sécurité globale du système.
 
+
+> *Un diagramme simplifié des rôles et des permissions pourra être intégré afin de faciliter la visualisation des droits associés à chaque profil utilisateur.*
 ---
 
 ## Sécurité des échanges et fonctionnalités temps réel
@@ -61,3 +64,7 @@ La gestion des informations sensibles liées aux paiements est entièrement dél
 ## Approche globale et objectifs de sécurité
 
 L’ensemble des mécanismes mis en place s’inscrit dans une démarche globale de **sécurité par conception**. Même si l’application reste un prototype, les choix réalisés reflètent des pratiques professionnelles adaptées à une application réelle. L’objectif n’est pas uniquement de protéger le système contre les attaques courantes, mais également de démontrer une compréhension approfondie des enjeux de sécurité propres aux applications web modernes.
+
+---
+
+> *Dans une version finalisée du projet, cette section pourra être enrichie par des éléments visuels complémentaires, tels que des schémas conceptuels ou des illustrations fonctionnelles, sans modifier les principes de sécurité décrits ci-dessus.*
