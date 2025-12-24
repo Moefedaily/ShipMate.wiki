@@ -86,4 +86,4 @@ Elle constitue une base essentielle pour :
 * [Les spécifications fonctionnelles](functional-specifications)
 * [La gestion des droits et permissions](la-gestion-des-droits-et-permissions)
 * [La conception des interfaces](interface-design)
-* [La sécurité de l’application](application-security)
+* [La sécurité de l’application](Security)
