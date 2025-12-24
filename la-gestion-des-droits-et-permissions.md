@@ -70,4 +70,4 @@ Les aspects techniques liés à l’authentification, à la gestion des sessions
 
 La gestion des droits et permissions dans ShipMate repose sur une combinaison de rôles, de règles contextuelles et de contrôles systématiques. Cette approche permet d’assurer la cohérence fonctionnelle de la plateforme, de sécuriser les interactions et de garantir un cadre de confiance pour l’ensemble des utilisateurs.
 
-Cette section constitue une base essentielle pour la compréhension des choix effectués en matière de [La conception des interfaces](interface-design) et de [sécurité](application-security).
+Cette section constitue une base essentielle pour la compréhension des choix effectués en matière de [La conception des interfaces](interface-design) et de [sécurité](Security).
