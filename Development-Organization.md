@@ -32,7 +32,7 @@ Cette approche permet de découper le projet en unités de travail maîtrisables
 
 ## Organisation par milestones et roadmap
 
-Le projet est structuré autour de **milestones**, chacune représentant une étape majeure du développement. Chaque milestone regroupe un ensemble cohérent d’issues correspondant à un objectif fonctionnel précis, par exemple l’authentification, la gestion des expéditions ou les fonctionnalités temps réel.
+Le projet est structuré autour de [**milestones**](Roadmap-Phases), chacune représentant une étape majeure du développement. Chaque milestone regroupe un ensemble cohérent d’issues correspondant à un objectif fonctionnel précis, par exemple l’authentification, la gestion des expéditions ou les fonctionnalités temps réel.
 
 Cette organisation permet de définir une **roadmap claire**, facilitant la planification du travail et l’évaluation de l’avancement du projet. Les milestones servent également de repères pour valider progressivement les fonctionnalités clés de l’application.
 
