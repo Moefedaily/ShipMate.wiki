@@ -88,18 +88,6 @@ L’intervention administrative est principalement limitée aux situations excep
 
 ---
 
-## Diagramme des interactions utilisateurs
-
-Le diagramme suivant illustre les interactions de haut niveau entre les différents rôles et la plateforme ShipMate.
-
-
-<img width="580" height="350" alt="ChatGPT Image 23 déc  2025, 19_37_28" src="https://github.com/user-attachments/assets/a23228e1-47a0-449a-b458-b307e115d386" />
-
-
-Ce diagramme complète le flux fonctionnel global en montrant **qui interagit avec le système**, sans détailler les états internes des expéditions.
-
----
-
 ## Conclusion de la section
 
 Les spécifications fonctionnelles décrivent l’ensemble des comportements attendus de la plateforme ShipMate et les règles qui encadrent les interactions entre utilisateurs. Elles constituent une base essentielle pour les sections suivantes, notamment celles dédiées à la gestion des droits et permissions, à la conception des interfaces et à la sécurité de l’application.
