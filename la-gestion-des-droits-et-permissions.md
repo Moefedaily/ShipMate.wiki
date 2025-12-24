@@ -10,6 +10,8 @@ L’accès aux fonctionnalités de ShipMate repose sur une combinaison de plusie
 
 Ces principes permettent au système de contrôler finement les autorisations et d’éviter toute action incohérente ou non légitime.
 
+> *Un diagramme synthétique des rôles et des permissions pourra être intégré ultérieurement afin de faciliter la visualisation des règles d’accès décrites dans cette section.*
+
 ---
 
 ## Droits liés au rôle d’Expéditeur
@@ -26,7 +28,7 @@ L’expéditeur conserve néanmoins des droits essentiels, tels que le suivi de 
 
 Le conducteur dispose de droits orientés vers l’exécution de la livraison. Il peut consulter les expéditions disponibles, accéder aux détails des annonces publiées et accepter une expédition lorsqu’il souhaite en assurer le transport.
 
-L’acceptation d’une expédition constitue un engagement fort. À partir de ce moment, le conducteur devient le seul utilisateur autorisé à intervenir sur la livraison concernée. Il peut mettre à jour les statuts de livraison afin de refléter l’avancement réel du transport et informer l’expéditeur de toute évolution significative.
+L’acceptation d’une expédition constitue un engagement fort. À partir de ce moment, le conducteur devient alors le seul utilisateur autorisé à intervenir sur les actions liées à la livraison concernée. Il peut mettre à jour les statuts de livraison afin de refléter l’avancement réel du transport et informer l’expéditeur de toute évolution significative.
 
 Le conducteur n’est en revanche pas autorisé à modifier les informations initiales de l’expédition ni à intervenir sur les aspects financiers ou administratifs. Comme l’expéditeur, il dispose de la possibilité de signaler un problème si une difficulté survient au cours de la livraison.
 
